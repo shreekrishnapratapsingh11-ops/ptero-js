@@ -1,0 +1,8 @@
+Diamonds Dark Theme for Pterodactyl
+Requires Blueprint: https://blueprint.zip
+
+1. Upload diamonds.blueprint to your panel directory (usually /var/www/pterodactyl).
+2. Run:  cd /var/www/pterodactyl && blueprint -install diamonds
+3. Open Admin > Extensions > Diamonds Dark Theme to set your accent, branding and announcements.
+
+Tip: press Ctrl+K (Cmd+K on Mac) anywhere in the panel to open the command palette.
